@@ -1,0 +1,70 @@
+/* React-специфичные дополнения к фирменным стилям */
+
+main:focus {
+  outline: none;
+}
+
+.product-rating__link {
+  padding: 0;
+  font-family: var(--tn-sans);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--tn-text);
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--tn-border-strong);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.product-rating__link:hover {
+  color: var(--tn-accent);
+  border-bottom-color: var(--tn-accent);
+}
+
+.js-check-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.js-check-card {
+  padding: clamp(1.25rem, 3vw, 2rem);
+  background: var(--tn-surface);
+  border: 1px solid var(--tn-border);
+  border-radius: var(--tn-radius);
+}
+
+.js-check-card h2 {
+  margin: 0 0 1rem;
+  font-family: var(--tn-serif);
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.js-message {
+  margin: 0 0 0.75rem;
+  font-weight: 600;
+  color: var(--tn-accent);
+}
+
+.product-output {
+  padding: 1rem;
+  margin: 0 0 1rem;
+  overflow-x: auto;
+  font-family: var(--tn-sans);
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: #f9fafb;
+  white-space: pre-wrap;
+  background: #111827;
+  border-radius: 8px;
+}
+
+@media (max-width: 767.98px) {
+  .js-check-grid {
+    grid-template-columns: 1fr;
+  }
+}
